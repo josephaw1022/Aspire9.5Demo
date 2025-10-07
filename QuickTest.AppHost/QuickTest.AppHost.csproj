@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.5.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>fb8abbfb-b93e-4685-afc5-05d65e405f3d</UserSecretsId>
+    <!-- Hide the warning -->
+    <NoWarn>$(NoWarn);ASPIRECOMPUTE001</NoWarn>
+
+    <!-- If you treat warnings as errors, exempt just this one -->
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);ASPIRECOMPUTE001</WarningsNotAsErrors>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.5.0" />
+    <PackageReference Include="Aspire.Hosting.Azure.CosmosDB" Version="9.5.0" />
+    <PackageReference Include="Aspire.Hosting.Azure.EventHubs" Version="9.5.0" />
+    <PackageReference Include="Aspire.Hosting.Azure.Functions" Version="9.5.0-preview.1.25474.7" />
+    <PackageReference Include="Aspire.Hosting.Azure.Storage" Version="9.5.0" />
+    <PackageReference Include="Aspire.Hosting.Kubernetes" Version="9.5.0-preview.1.25474.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference
+      Include="../QuickTest.FirstAspireAzureFunctionApp/QuickTest_FirstAspireAzureFunctionApp.csproj" />
+  </ItemGroup>
+
+</Project>

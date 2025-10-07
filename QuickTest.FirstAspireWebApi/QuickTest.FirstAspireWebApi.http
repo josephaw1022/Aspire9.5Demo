@@ -1,0 +1,6 @@
+@QuickTest.FirstAspireWebApi_HostAddress = http://localhost:5169
+
+GET {{QuickTest.FirstAspireWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
